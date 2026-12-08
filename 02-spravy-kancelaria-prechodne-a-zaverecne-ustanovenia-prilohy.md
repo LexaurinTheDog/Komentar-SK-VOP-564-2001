@@ -172,7 +172,7 @@ Prechodné ustanovenie účinné od 1. januára 2014 má rovnakú štruktúru ak
 
 > V roku 2015 sú platové pomery verejného ochrancu práv, paušálne náhrady a náhrady ďalších výdavkov súvisiacich s vykonávaním tejto funkcie rovnaké ako platové pomery, paušálne náhrady a náhrady ďalších výdavkov poslanca národnej rady vo funkcii podpredsedu národnej rady ustanovené osobitným predpisom, pričom plat verejného ochrancu práv sa zvýši o 5 %.
 
-Prechodné ustanovenie účinné od 1. januára 2015 upravovalo platové pomery verejného ochrancu práv na rok 2015 rovnakým spôsobom ako § 28a a § 28b: väzba na platové pomery poslanca vo funkcii podpredsedu národnej rady (§ 26) a zvýšenie platu o 5 %. Ustanovenie bolo jednorazové, viazané na kalendárny rok 2015, a v súčasnosti sa neuplatňuje.
+Prechodné ustanovenie účinné od 1. januára 2015 upravovalo platové pomery verejného ochrancu práv na rok 2015 rovnakým spôsobom ako § 28a a § 28b: väzba na platové pomery poslanca vo funkcii podpredsedu národnej rady (§ 26) a zvýšenie platu o 5 %. Ustanovenie bolo jednorazové, viazané na kalendárny rok 2015, a v súčasnosti sa neuplatňuje. Jeho význam je dnes najmä dokumentačný: pri spätnom posudzovaní nárokov ochrancu za rok 2015 (napríklad pri výpočte náhrad alebo dávok odvodených od platu) treba vychádzať z platu zvýšeného o 5 %, nie zo samotného pravidla § 26.
 
 ### § 28d — Prechodné ustanovenie účinné od 1. januára 2016
 
